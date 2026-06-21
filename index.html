@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feliz Día del Padre</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e3a8a,#2563eb);
+    color:white;
+    overflow-x:hidden;
+}
+
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:15px;
+    animation:fadeIn 2s ease;
+}
+
+.hero p{
+    font-size:1.3rem;
+    max-width:700px;
+    animation:fadeIn 3s ease;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding-bottom:60px;
+}
+
+.card{
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(10px);
+    border-radius:25px;
+    padding:30px;
+    margin:30px 0;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.02);
+}
+
+.card h2{
+    color:#ffd700;
+    margin-bottom:15px;
+    font-size:2rem;
+}
+
+.card p{
+    font-size:1.1rem;
+    line-height:1.8;
+}
+
+.gracias{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.gracias h2{
+    font-size:3rem;
+    color:#ffd700;
+}
+
+.gracias p{
+    margin-top:20px;
+    font-size:1.2rem;
+    max-width:800px;
+    margin-left:auto;
+    margin-right:auto;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:rgba(0,0,0,0.25);
+}
+
+.corazon{
+    position:fixed;
+    color:red;
+    animation:flotar 8s linear infinite;
+    opacity:0.5;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes flotar{
+    from{
+        transform:translateY(100vh);
+    }
+    to{
+        transform:translateY(-100px);
+    }
+}
+</style>
+</head>
+
+<body>
+
+    <audio autoplay loop>
+    <source src="miviejo.mp3" type="audio/mpeg">
+</audio>
+
+<div class="corazon" style="left:10%;font-size:30px;">❤</div>
+<div class="corazon" style="left:30%;font-size:25px;animation-delay:2s;">❤</div>
+<div class="corazon" style="left:50%;font-size:35px;animation-delay:4s;">❤</div>
+<div class="corazon" style="left:70%;font-size:28px;animation-delay:1s;">❤</div>
+<div class="corazon" style="left:90%;font-size:22px;animation-delay:3s;">❤</div>
+
+<section class="hero">
+    <div style="text-align:center; margin:50px 0;">
+    <img src="img/papa.jpg" alt="Mi papá"
+         style="
+         width:300px;
+         height:300px;
+         object-fit:cover;
+         border-radius:50%;
+         border:6px solid #ffd700;
+         box-shadow:0 0 25px rgba(255,215,0,0.5);
+         ">
+</div>
+    <h1>👨‍👦 Feliz Día del Padre</h1>
+    <p>
+        Hoy quiero dedicar esta página a una de las personas más importantes de mi vida:
+        mi papito hermoso, quien me ha acompañado, guiado y apoyado en cada paso que doy.
+    </p>
+</section>
+
+<div class="container">
+    <div style="text-align:center; margin:50px 0;">
+    <img src="img/dani.jpg" alt="Mi papá"
+         style="
+         width:300px;
+         height:300px;
+         object-fit:cover;
+         border-radius:10%;
+         border:6px solid #ff0000;
+         box-shadow:0 0 25px rgba(255,215,0,0.5);
+         ">
+    <div class="card">
+        <h2>¿Quién es mi papá?</h2>
+        <p>
+            Mi papá es una persona muy importante en mi vida. Además de ser un excelente padre, es carabinero, un trabajo que necesita valentía, compromiso y constancia. Siempre ha estado presente para apoyarme y enseñarme con el ejemplo. Me siento orgulloso de él por todo lo que hace tanto por su familia como por la demas gente aunque sea malo a veces con ellos jajajjaja.
+        </p>
+    </div>
+
+        <div style="text-align:center; margin:50px 0;">
+    <img src="img/magda.jpg" alt="Mi papá"
+         style="
+         width:300px;
+         height:300px;
+         object-fit:cover;
+         border-radius:10%;
+         border:6px solid #09ff00;
+         box-shadow:0 0 25px rgba(255,215,0,0.5);
+         ">
+    <div class="card">
+        
+        <h2>Sus valores</h2>
+        <p>
+           Los valores que más admiro de mi papá son su responsabilidad, dedicación y perseverancia. Siempre cumple con sus deberes y da lo mejor de sí en todo lo que hace. También es una persona constante, que no se rinde ante las dificultades y que me ha enseñado la importancia del esfuerzo para alcanzar las metas. Además, es muy cariñoso y demuestra su amor a través de sus acciones y preocupación por nuestra familia.
+        </p>
+    </div>
+    <div style="text-align:center; margin:50px 0;">
+    <img src="img/nahuel.jpg" alt="Mi papá"
+         style="
+         width:300px;
+         height:300px;
+         object-fit:cover;
+         border-radius:70%;
+         border:6px solid #4400ff;
+         box-shadow:0 0 25px rgba(255,215,0,0.5);
+         ">
+    <div class="card">
+        <h2>¿Por qué es el mejor?</h2>
+        <p>
+       Mi papá es el mejor porque siempre puedo contar con él. Me apoya en los momentos 
+       difíciles, celebra mis logros y me motiva a seguir adelante cuando algo no sale bien.
+        Su ejemplo me inspira a ser una mejor persona cada día. Gracias a él he aprendido 
+        que la disciplina, el respeto y el trabajo duro son fundamentales para la vida.
+        </p>
+    </div>
+
+</div>
+    <div style="text-align:center; margin:50px 0;">
+    <img src="img/familia.jpg" alt="Mi papá"
+         style="
+         width:300px;
+         height:300px;
+         object-fit:cover;
+         border-radius:50%;
+         border:6px solid #ff00ea;
+         box-shadow:0 0 25px rgba(255,215,0,0.5);
+         ">
+<section class="gracias">
+    <h2>Gracias por Todo ❤️</h2>
+    <p>
+        Gracias por cada consejo, cada enseñanza y cada sacrificio que has hecho por nuestra familia. Gracias por protegernos, cuidarnos y esforzarte día a día para darnos lo mejor. Te admiro por tu fuerza, tu dedicación y tu gran corazón. Me siento muy afortunado de tener un papá como tú.
+    </p>
+
+    <br>
+
+    <h3>Te quiero mucho, papá.</h3>
+</section>
+
+<footer>
+    Creado con cariño para el mejor para del mundo <br>
+    att: Tomy 💙
+</footer>
+
+</body>
+</html>
